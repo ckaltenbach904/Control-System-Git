@@ -1,0 +1,39 @@
+# Secrets and credentials - never commit these
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+credentials*
+secrets.*
+
+# Terraform / infrastructure state
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+
+# Ansible
+*.retry
+vault_pass*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
